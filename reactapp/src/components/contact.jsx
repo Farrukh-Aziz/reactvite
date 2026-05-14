@@ -124,7 +124,7 @@
 function users(){
   const students=["ALI","Hamza","Abeer","majid","hashirbdhfgds"]
   //INCLUDES
-  const contian= students.filter((student)=>student.toUpperCase().includes("H"))
+  const contian= studeMGF,DN,MFNGFNnts.filter((student)=>student.toUpperCase().includes("H"))
   //START WITH 
   const startWth=students.filter((student)=>student.toLowerCase().startsWith("h"))
   // end with
